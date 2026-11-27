@@ -1,0 +1,29 @@
+OWASP A01 Broken Access Control - Users must only act within their permissions. Deny access by default, check permissions on the server for every request, and never trust IDs or roles sent by the client.
+
+OWASP A02 Cryptographic Failures - Protect sensitive data in transit and at rest. Use TLS everywhere and strong algorithms. Passwords must be hashed with bcrypt, scrypt or Argon2, never stored in plain text.
+
+OWASP A03 Injection - Never put untrusted input directly into queries or commands. Use parameterized queries, validate input on the server, and avoid eval and exec.
+
+OWASP A04 Insecure Design - Plan security during design. Use threat modeling, rate limits and abuse-case thinking instead of trusting the client.
+
+OWASP A05 Security Misconfiguration - Remove default accounts and passwords, disable debug mode and verbose errors in production, and harden every server and framework.
+
+OWASP A06 Vulnerable and Outdated Components - Keep libraries and servers patched, track dependencies and remove unused ones.
+
+OWASP A07 Identification and Authentication Failures - Limit login attempts, use multi-factor authentication, block weak and breached passwords, and never expose session IDs in URLs.
+
+OWASP A08 Software and Data Integrity Failures - Verify updates and packages with signatures, use trusted sources, and avoid insecure deserialization.
+
+OWASP A09 Security Logging and Monitoring Failures - Log logins, failures and access control errors, store logs safely, and never log passwords or secrets.
+
+OWASP A10 Server-Side Request Forgery - Do not fetch user-supplied URLs blindly. Allow-list destinations and block internal addresses.
+
+NIST 800-63B Length and Composition - Favor length over complexity. Allow long passphrases and pasting, and do not force uppercase, number and symbol rules.
+
+NIST 800-63B Expiry - Do not force periodic password changes. Require a change only when a breach is known or suspected.
+
+NIST 800-63B Checking Passwords - Reject common, expected and breached passwords, and avoid password hints and security questions.
+
+NIST 800-63B Storing Passwords - Store only salted hashes made with a slow function such as Argon2, bcrypt, scrypt or PBKDF2. Never store or log plain text passwords.
+
+NIST 800-63B Throttling and MFA - Limit failed login attempts and offer multi-factor authentication for sensitive accounts.
